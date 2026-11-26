@@ -1,0 +1,90 @@
+CRITICAL - 2026-11-24 06:58:56 --> ErrorException: Undefined variable $nama
+[Method: GET, Route: /]
+in APPPATH\Views\v_multimedia.php on line 150.
+ 1 APPPATH\Views\v_multimedia.php(150): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $nama', 'E:\\Laragon\\laragon\\www\\SISMUL_Pertemuan1\\app\\Views\\v_multimedia.php', 150)
+ 2 SYSTEMPATH\View\View.php(238): include('E:\\Laragon\\laragon\\www\\SISMUL_Pertemuan1\\app\\Views\\v_multimedia.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('v_multimedia', [], true)
+ 5 APPPATH\Controllers\Multimedia.php(10): view('v_multimedia', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Multimedia->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Multimedia))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('E:\\Laragon\\laragon\\www\\SISMUL_Pertemuan1\\public\\index.php')
+CRITICAL - 2026-11-24 06:58:59 --> ErrorException: Undefined variable $nama
+[Method: GET, Route: /]
+in APPPATH\Views\v_multimedia.php on line 150.
+ 1 APPPATH\Views\v_multimedia.php(150): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $nama', 'E:\\Laragon\\laragon\\www\\SISMUL_Pertemuan1\\app\\Views\\v_multimedia.php', 150)
+ 2 SYSTEMPATH\View\View.php(238): include('E:\\Laragon\\laragon\\www\\SISMUL_Pertemuan1\\app\\Views\\v_multimedia.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('v_multimedia', [], true)
+ 5 APPPATH\Controllers\Multimedia.php(10): view('v_multimedia', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Multimedia->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Multimedia))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('E:\\Laragon\\laragon\\www\\SISMUL_Pertemuan1\\public\\index.php')
+CRITICAL - 2026-11-24 06:58:59 --> ErrorException: Undefined variable $nama
+[Method: GET, Route: /]
+in APPPATH\Views\v_multimedia.php on line 150.
+ 1 APPPATH\Views\v_multimedia.php(150): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $nama', 'E:\\Laragon\\laragon\\www\\SISMUL_Pertemuan1\\app\\Views\\v_multimedia.php', 150)
+ 2 SYSTEMPATH\View\View.php(238): include('E:\\Laragon\\laragon\\www\\SISMUL_Pertemuan1\\app\\Views\\v_multimedia.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('v_multimedia', [], true)
+ 5 APPPATH\Controllers\Multimedia.php(10): view('v_multimedia', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Multimedia->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Multimedia))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('E:\\Laragon\\laragon\\www\\SISMUL_Pertemuan1\\public\\index.php')
+CRITICAL - 2026-11-24 07:00:32 --> ErrorException: Undefined variable $nama
+[Method: GET, Route: /]
+in APPPATH\Views\v_multimedia.php on line 150.
+ 1 APPPATH\Views\v_multimedia.php(150): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $nama', 'E:\\Laragon\\laragon\\www\\SISMUL_Pertemuan1\\app\\Views\\v_multimedia.php', 150)
+ 2 SYSTEMPATH\View\View.php(238): include('E:\\Laragon\\laragon\\www\\SISMUL_Pertemuan1\\app\\Views\\v_multimedia.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('v_multimedia', [], true)
+ 5 APPPATH\Controllers\Multimedia.php(10): view('v_multimedia', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Multimedia->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Multimedia))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('E:\\Laragon\\laragon\\www\\SISMUL_Pertemuan1\\public\\index.php')
+CRITICAL - 2026-11-24 07:00:46 --> ErrorException: Undefined variable $nama
+[Method: GET, Route: /]
+in APPPATH\Views\v_multimedia.php on line 150.
+ 1 APPPATH\Views\v_multimedia.php(150): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $nama', 'E:\\Laragon\\laragon\\www\\SISMUL_Pertemuan1\\app\\Views\\v_multimedia.php', 150)
+ 2 SYSTEMPATH\View\View.php(238): include('E:\\Laragon\\laragon\\www\\SISMUL_Pertemuan1\\app\\Views\\v_multimedia.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('v_multimedia', [], true)
+ 5 APPPATH\Controllers\Multimedia.php(10): view('v_multimedia', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Multimedia->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Multimedia))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('E:\\Laragon\\laragon\\www\\SISMUL_Pertemuan1\\public\\index.php')
+CRITICAL - 2026-11-24 07:00:46 --> ErrorException: Undefined variable $nama
+[Method: GET, Route: /]
+in APPPATH\Views\v_multimedia.php on line 150.
+ 1 APPPATH\Views\v_multimedia.php(150): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $nama', 'E:\\Laragon\\laragon\\www\\SISMUL_Pertemuan1\\app\\Views\\v_multimedia.php', 150)
+ 2 SYSTEMPATH\View\View.php(238): include('E:\\Laragon\\laragon\\www\\SISMUL_Pertemuan1\\app\\Views\\v_multimedia.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('v_multimedia', [], true)
+ 5 APPPATH\Controllers\Multimedia.php(10): view('v_multimedia', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Multimedia->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Multimedia))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('E:\\Laragon\\laragon\\www\\SISMUL_Pertemuan1\\public\\index.php')
