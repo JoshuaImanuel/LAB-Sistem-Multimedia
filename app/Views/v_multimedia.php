@@ -19,12 +19,26 @@
             line-height: 1.7;
         }
 
-        /* Header */
+        /* Header dengan Logo */
+        .header-brand {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            animation: munculHalus 1s ease-out;
+        }
+
+        .header-brand img {
+            width: 55px;
+            height: 55px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 2px solid #cbd5e1;
+        }
+
         h1 {
             font-family: 'Poppins', sans-serif;
             color: #0f172a;
-            margin-bottom: 4px;
-            animation: munculHalus 1s ease-out;
+            margin: 0;
         }
 
         h2 {
@@ -60,7 +74,36 @@
             animation: geserKiri 15s linear infinite;
         }
 
-        /* Blok Plain Text */
+        /* Galeri Gambar */
+        .galeri-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 16px;
+            margin-top: 15px;
+        }
+
+        .kartu-gambar {
+            background: #ffffff;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .kartu-gambar img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+
+        .kartu-gambar p {
+            margin: 8px 0 0;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #475569;
+        }
+
         .catatan-polos {
             font-family: monospace;
             background-color: #e2e8f0;
@@ -69,7 +112,6 @@
             font-size: 0.92rem;
         }
 
-        /* Keyframes Animasi */
         @keyframes munculHalus {
             from { opacity: 0; transform: translateY(-12px); }
             to { opacity: 1; transform: translateY(0); }
@@ -91,8 +133,14 @@
 </head>
 <body>
 
-    <h1>Dev Studio</h1>
-    <small>Dikelola oleh: <?= esc($nama); ?> (<?= esc($npm); ?> - <?= esc($kelas); ?>)</small>
+    <!-- Header dengan Komponen Gambar -->
+    <div class="header-brand">
+        <img src="<?= base_url('assets/img/logo.png'); ?>" alt="Logo Dev Studio">
+        <div>
+            <h1>Dev Studio</h1>
+            <small>Dikelola oleh: <?= esc($nama); ?> (<?= esc($npm); ?> - <?= esc($kelas); ?>)</small>
+        </div>
+    </div>
 
     <div class="promo-banner">
         <span>PROMO : Diskon 20% pembuatan website &amp; sistem inventaris berbasis PHP dan React!</span>
@@ -104,6 +152,19 @@
     <p>
         <strong>Dev Studio</strong> menyediakan jasa pembuatan <i>landing page</i>, sistem informasi akademik, hingga aplikasi kasir berbasis web. Setiap proyek dikerjakan dengan struktur kode yang rapi, <span style="color: #0284c7; font-weight: bold;">tampilan responsif</span>, serta keamanan data yang terjamin.
     </p>
+
+    <!-- Bagian Galeri Komponen Gambar -->
+    <h2>Portofolio &amp; Aktivitas Studio</h2>
+    <div class="galeri-grid">
+        <div class="kartu-gambar">
+            <img src="<?= base_url('assets/img/banner.png'); ?>" alt="Workspace Pengembangan Web">
+            <p>Pengembangan Sistem Web</p>
+        </div>
+        <div class="kartu-gambar">
+            <img src="<?= base_url('assets/img/animasi.gif'); ?>" alt="Suasana Coding">
+            <p>Proses Debugging &amp; Testing</p>
+        </div>
+    </div>
 
     <h3>Informasi Kontak &amp; Jam Operasional</h3>
     <p class="catatan-polos">
